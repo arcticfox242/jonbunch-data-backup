@@ -1,0 +1,28 @@
+#include <winuser.h>
+1 ICON "app.ico"
+1 24 "app.manifest"
+LOGOBIN RCDATA "logo.bin"
+LOGOJPG RCDATA "logo.jpg"
+1 VERSIONINFO
+FILEVERSION 1,1,1,0
+PRODUCTVERSION 1,1,1,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "Jon Bunch Computer Repair"
+      VALUE "FileDescription", "Portable Data Backup Utility"
+      VALUE "FileVersion", "1.1.1.0"
+      VALUE "InternalName", "JonBunch_Backup"
+      VALUE "LegalCopyright", "Jon Bunch Computer Repair - support.jonbunch.com"
+      VALUE "OriginalFilename", "JonBunch_Backup.exe"
+      VALUE "ProductName", "Jon Bunch Portable Data Backup Utility"
+      VALUE "ProductVersion", "1.1.1.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 0x04B0
+  END
+END
